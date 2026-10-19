@@ -1,0 +1,23 @@
+server4test:
+  verbose: false
+  browser-test:
+    files:
+      - test/fixtures/drop-native-group-by.js
+      - lib/polyfills-bro.js
+      - test/fixtures/log-all.js
+      - local-instrumented/lib/require-bro.js
+      - server4test-browser-assert.js
+      - test/fixtures/explicit-name.js
+      - test/fixtures/global-module-name.js
+      - test/fixtures/deduced-name.min.js
+      - test/fixtures/folder-name/dist/index.js
+      - test/fixtures/with-dependencies.js
+      - test/fixtures/plain-global.js
+      - node_modules/best-globals/best-globals.js
+      - node_modules/like-ar/like-ar.js
+      - node_modules/big.js/big.js
+      - node_modules/json4all/json4all.js
+      - node_modules/js-to-html/lib/js-to-html.js
+      - node_modules/type-store/type-store.js
+      - test/test-require-bro.js
+      - test/test-polyfills-bro.js

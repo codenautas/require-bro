@@ -2,7 +2,7 @@
 
 module.exports = [
     {
-        ignores: ["dist/**", "lib/polyfills-bro.js", "server/pdemo-server.mjs"]
+        ignores: ["dist/**", "lib/polyfills-bro.js", "server/pdemo-server.mjs", "coverage/**", "local-*/**"]
     },
     {
         languageOptions: {
