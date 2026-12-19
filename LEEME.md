@@ -15,6 +15,7 @@ $ npm install require-bro
 [![npm-version](https://img.shields.io/npm/v/require-bro.svg)](https://npmjs.org/package/require-bro)
 [![downloads](https://img.shields.io/npm/dm/require-bro.svg)](https://npmjs.org/package/require-bro)
 [![build](https://github.com/codenautas/require-bro/actions/workflows/build-and-test.yml/badge.svg)](https://github.com/codenautas/require-bro/actions/workflows/build-and-test.yml)
+[![coverage](https://img.shields.io/coveralls/codenautas/require-bro/master.svg)](https://coveralls.io/r/codenautas/require-bro)
 [![qa-control](https://github.com/codenautas/require-bro/actions/workflows/qa-control.yml/badge.svg)](https://github.com/codenautas/require-bro/actions/workflows/qa-control.yml)
 
 <!--multilang buttons-->

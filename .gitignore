@@ -37,4 +37,4 @@ node_modules
 local-*
 *-local.*
 
-.claude/settings.json
+.claude/
