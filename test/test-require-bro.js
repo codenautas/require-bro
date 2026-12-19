@@ -93,7 +93,7 @@ describe('require-bro', function(){
             ['http://localhost:1234/mi-lib/umd/index.umd.min.js', 'mi-lib'],
             // sin directorio anterior al de build: queda el nombre del servidor
             ['http://servidor/umd/index.js', 'servidor'],
-            ['http://cdn.midominio.com/umd/index.js', 'cdn.midominio.com'],
+            ['https://cdn.midominio.com/umd/index.js', 'cdn.midominio.com'],
             // paquete dentro de node_modules
             ['http://localhost:1234/node_modules/foo/lib/index.js', 'foo'],
         ];
